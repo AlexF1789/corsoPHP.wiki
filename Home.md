@@ -1,1 +1,1 @@
-Wiki
+Benvenuto nella wiki del corso PHP, all'interno di questo spazio sono riportate le informazioni circa la configurazione del proprio sistema sia in formato testuale sia come link che portano a video YouTube.
